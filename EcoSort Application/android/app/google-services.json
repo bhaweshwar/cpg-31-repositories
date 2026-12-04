@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090458363905",
+    "project_id": "sortify-c7615",
+    "storage_bucket": "sortify-c7615.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090458363905:android:044d654428e2e38a723800",
+        "android_client_info": {
+          "package_name": "com.example.sortify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCic2k6mz0Wk6ctgTpecW8M5rwW5AoDJmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
