@@ -1,0 +1,16 @@
+# Environment variables and secrets
+.env
+**/.env
+!.env.example
+
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Separate Git metadata directory
+.git-ecosort/work/npm-cache/
+.git-ecosort/
+work/npm-cache/
