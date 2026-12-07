@@ -1,0 +1,19 @@
+Input Size: 224 x 224 x 3
+Color Format: RGB
+Image Format: float32
+Pixel Range: 0 to 255
+Normalization: None
+
+Preprocessing:
+1. Read image.
+2. Correct EXIF orientation where possible.
+3. Convert image to RGB.
+4. Resize to 224 x 224.
+5. Convert to float32 NumPy array.
+6. Add batch dimension.
+
+Class Output Mapping:
+0 = Wet
+1 = Dry
+2 = E-Waste
+3 = Metal
